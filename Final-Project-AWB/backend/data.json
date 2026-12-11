@@ -1,0 +1,5 @@
+[
+  { "id": 1, "title": "Créer le dépôt GitHub de l'équipe", "priority": "high", "completed": true },
+  { "id": 2, "title": "Écrire l'API Node.js", "priority": "high", "completed": false },
+  { "id": 3, "title": "Construire l'interface Vue.js", "priority": "medium", "completed": false }
+]
